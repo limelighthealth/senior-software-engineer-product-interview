@@ -49,15 +49,15 @@ Display all valid transactions in a table, sorted by transaction date. The table
 - Transaction Date
 - Full Name (firstName + lastName)
 
-**Top Spenders Table:**
-
-Display a separate table showing the users with the 3 largest total amounts spent. The table should include:
-- User ID
-- Full Name (firstName + lastName)
-- Total Amount
-
 ### API
 
 Mock API calls are available in [src/http-client.ts](src/http-client.ts):
 - `getTransactions()` - Returns all transactions
 - `getUsers()` - Returns all users
+
+### Stretch Goal
+
+Display a separate table showing the users with the 3 largest total amounts spent. The table should include:
+- User ID
+- Full Name (firstName + lastName)
+- Total Amount
